@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-01T11:07:13.256819+09:00",
+  "updated_at": "2026-12-01T17:42:50.200122+09:00",
   "events": [
+    {
+      "id": "junior-news-48da81489c71dda9",
+      "title": "【公式お知らせ】猪狩蒼弥 2027/3/19(金)公開 映画『マッシュル』に出演決定！",
+      "date": "2027-03-19T12:00:00+09:00",
+      "type": "その他",
+      "member": "グループ",
+      "status": "公式発表",
+      "url": "https://mashle.toho-movie.jp/",
+      "memo": "お知らせの掲載日です。12:00は仮の確認時刻で、出演日時・発売時刻ではありません。"
+    },
     {
       "id": "junior-news-f9627ea234f3674c",
       "title": "【公式お知らせ】KEY TO LIT ACEes　B&ZAI　Howzit　他ジュニア COUNTDOWN CONCERT 2026-2027 STARTO to WORLD",
@@ -69,6 +79,26 @@
       "member": "グループ",
       "status": "公式発表",
       "url": "https://jr-official.starto.jp/s/jr/live/10196?ima=0712&artist=",
+      "memo": "お知らせの掲載日です。12:00は仮の確認時刻で、出演日時・発売時刻ではありません。"
+    },
+    {
+      "id": "junior-news-b35c0deda447acc5",
+      "title": "【公式お知らせ】KEY TO LIT ACEes　B&ZAI　Howzit　他ジュニア COUNTDOWN CONCERT 2026-2027 STARTO to WORLD",
+      "date": "2026-12-31T12:00:00+09:00",
+      "type": "その他",
+      "member": "グループ",
+      "status": "公式発表",
+      "url": "https://jr-official.starto.jp/s/jr/live/10196?ima=4249&artist=",
+      "memo": "お知らせの掲載日です。12:00は仮の確認時刻で、出演日時・発売時刻ではありません。"
+    },
+    {
+      "id": "junior-news-3eec9894c9fbeff6",
+      "title": "【公式お知らせ】KEY TO LIT 新写真12/9(水)より販売決定！",
+      "date": "2026-12-01T12:00:00+09:00",
+      "type": "グッズ・円盤",
+      "member": "グループ",
+      "status": "公式発表",
+      "url": "https://famikura-store.jp/s/j/diary/detail/5968",
       "memo": "お知らせの掲載日です。12:00は仮の確認時刻で、出演日時・発売時刻ではありません。"
     },
     {
