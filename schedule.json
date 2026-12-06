@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T22:16:33.341264+09:00",
+  "updated_at": "2026-12-07T04:10:09.775796+09:00",
   "events": [
     {
       "id": "junior-news-48da81489c71dda9",
@@ -299,6 +299,16 @@
       "member": "グループ",
       "status": "公式発表",
       "url": "https://jr-official.starto.jp/s/jr/live/10196?ima=1632&artist=",
+      "memo": "お知らせの掲載日です。12:00は仮の確認時刻で、出演日時・発売時刻ではありません。"
+    },
+    {
+      "id": "junior-news-64615e34b0529884",
+      "title": "【公式お知らせ】KEY TO LIT ACEes　B&ZAI　Howzit　他ジュニア COUNTDOWN CONCERT 2026-2027 STARTO to WORLD",
+      "date": "2026-12-31T12:00:00+09:00",
+      "type": "その他",
+      "member": "グループ",
+      "status": "公式発表",
+      "url": "https://jr-official.starto.jp/s/jr/live/10196?ima=1009&artist=",
       "memo": "お知らせの掲載日です。12:00は仮の確認時刻で、出演日時・発売時刻ではありません。"
     },
     {
